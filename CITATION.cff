@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: If you use this software, please cite it as below.
 title: "chaincanvas"
-abstract: "Draw compact monochrome pixel art and export an onchain-ready SVG payload."
+abstract: "Static browser tool that wraps pasted text, such as hand-written SVG for a monochrome pixel image, in a SHA-256 hashed JSON envelope and shows whether it fits Solana's 4,096-byte v1 limit. There is no drawing canvas or preview. Runs locally."
 repository-code: "https://github.com/nirholas/chaincanvas"
-url: "https://three.ws"
+url: "https://nirholas.github.io/chaincanvas/"
 authors:
   - name: three.ws
     website: "https://three.ws"
